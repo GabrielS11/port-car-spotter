@@ -3,6 +3,8 @@ import { Menu, Moon, Sun } from "lucide-react";
 import { useState } from "react";
 import { useTheme } from "@/components/theme-provider";
 
+import logo from '../assets/2025-10-10_16-04-removebg-preview.png'
+
 const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { theme, setTheme } = useTheme();
@@ -24,8 +26,10 @@ const Header = () => {
       <nav className="container mx-auto px-4 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           <div className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-xl">L</span>
+            <div className="w-10 h-10 rounded-lg to-accent flex items-center justify-center">
+              <span className="text-primary-foreground font-bold text-xl">
+                <img src={logo} style={{ height: "4vh" }} />
+              </span>
             </div>
             <span className="text-xl font-bold text-foreground">LocationPro</span>
           </div>

@@ -26,7 +26,7 @@ const Hero = () => {
           </div>
 
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-6 leading-tight">
-            Descubra o Local Perfeito para o Seu Stand de Carros
+            Descubra o Local Perfeito para o Seu Stand de Automóveis
           </h1>
 
           <p className="text-lg md:text-xl text-primary-foreground/90 mb-8 leading-relaxed">
@@ -39,6 +39,9 @@ const Hero = () => {
             <Button
               size="lg"
               className="bg-background text-primary hover:bg-background/90 group"
+              style={{
+                color: "white",
+              }}
             >
               Agendar Demonstração
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -79,7 +82,7 @@ const Hero = () => {
           </div>
         </div>
       </div>
-    </section>
+    </section >
   );
 };
 

@@ -1,5 +1,7 @@
 import { MapPin, Mail, Phone, Linkedin, Twitter } from "lucide-react";
 
+import logo from '../assets/2025-10-10_16-04-removebg-preview.png'
+
 const Footer = () => {
   return (
     <footer id="contact" className="bg-primary text-primary-foreground">
@@ -8,8 +10,10 @@ const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-accent flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-xl">L</span>
+              <div className="w-10 h-10 rounded-lg flex items-center justify-center">
+                <span className="text-primary-foreground font-bold text-xl">
+                  <img src={logo} style={{ height: "4vh" }} />
+                </span>
               </div>
               <span className="text-xl font-bold">LocationPro</span>
             </div>
