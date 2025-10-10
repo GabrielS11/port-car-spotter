@@ -38,10 +38,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-4">
             <Button
               size="lg"
-              className="bg-background text-primary hover:bg-background/90 group"
-              style={{
-                color: "white",
-              }}
+              className="bg-background text-primary hover:bg-background/90 group text-special-bg"
             >
               Agendar Demonstração
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
